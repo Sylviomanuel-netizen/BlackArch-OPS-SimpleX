@@ -1,0 +1,11 @@
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+*.AppImage
+*.zip
+*.tar.gz
+.env
+.simplex/
+backups/
