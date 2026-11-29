@@ -1,4 +1,4 @@
-![BLACKARCH OPS | SimpleX Secure Communications](<BlackArch Ops_ Secure Communications.png>)
+![BLACKARCH OPS | SimpleX Secure Communications](<BlackArch Ops_ Tor Communications Network.png>)
 
 <h1 align="center">BlackArch OPS | SimpleX</h1>
 <p align="center"><strong>BLACKARCH OPS | Research &amp; Investigation</strong></p>
